@@ -1,7 +1,4 @@
 feature work.
 add line in feature.txt.
-<<<<<<< Updated upstream
-=======
 practice git stash command.
 try one more git stash.
->>>>>>> Stashed changes
